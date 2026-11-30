@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Interview Portal</title>
+    <link rel="stylesheet" th:href="@{/dashboard.css}">
+</head>
+<body class="dashboard-page">
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a class="brand" th:href="@{/dashboard}" aria-label="Interview Portal dashboard">
+                <span class="brand-mark" aria-hidden="true">IP</span>
+                <span>Interview Portal</span>
+            </a>
+
+            <div class="nav-actions">
+                <a class="nav-profile" th:href="@{/profile}">
+                    <span class="avatar" aria-hidden="true" th:text="${username != null and !#strings.isEmpty(username) ? #strings.substring(username, 0, 1) : 'U'}">U</span>
+                    <span>My Profile</span>
+                </a>
+                <a class="logout-button" th:href="@{/logout}">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="dashboard-shell">
+        <section class="hero" aria-labelledby="welcome-heading">
+            <div class="hero-copy">
+                <p class="eyebrow">YOUR LEARNING DASHBOARD</p>
+                <h1 id="welcome-heading">Welcome back, <span th:text="${username}">Learner</span>.</h1>
+                <p class="hero-description">Build confidence for your next interview with focused study materials, practice tests, and progress tools in one place.</p>
+                <a class="primary-action" th:href="@{/mocktest}">Start a Mock Test <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="hero-panel" aria-hidden="true">
+                <span class="panel-label">READY TO PREPARE</span>
+                <strong>Learn. Practice.<br>Achieve.</strong>
+                <span class="panel-dot dot-one"></span>
+                <span class="panel-dot dot-two"></span>
+            </div>
+        </section>
+
+        <section class="content-section" aria-labelledby="materials-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">LEARNING RESOURCES</p>
+                    <h2 id="materials-heading">Study materials &amp; practice</h2>
+                </div>
+                <p>Choose a topic to study or put your knowledge to the test.</p>
+            </div>
+
+            <div class="resource-grid">
+                <a class="resource-card card-java" th:href="@{/java}">
+                    <span class="card-icon" aria-hidden="true">J</span>
+                    <span class="card-content"><strong>Java</strong><small>Core concepts &amp; questions</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-spring" th:href="@{/springboot}">
+                    <span class="card-icon" aria-hidden="true">S</span>
+                    <span class="card-content"><strong>Spring Boot</strong><small>Framework fundamentals</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-sql" th:href="@{/sql}">
+                    <span class="card-icon" aria-hidden="true">SQL</span>
+                    <span class="card-content"><strong>SQL</strong><small>Queries &amp; database skills</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-test" th:href="@{/mocktest}">
+                    <span class="card-icon" aria-hidden="true">01</span>
+                    <span class="card-content"><strong>Mock Test</strong><small>Practice under test conditions</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-spring-test" th:href="@{/springboottest}">
+                    <span class="card-icon" aria-hidden="true">SB</span>
+                    <span class="card-content"><strong>Spring Boot Mock Test</strong><small>Test your Spring Boot knowledge</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-history" th:href="@{/results}">
+                    <span class="card-icon" aria-hidden="true">↗</span>
+                    <span class="card-content"><strong>Mock Test History</strong><small>Review previous test attempts</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="resource-card card-certificate" th:href="@{/certificate}">
+                    <span class="card-icon" aria-hidden="true">★</span>
+                    <span class="card-content"><strong>Certificate</strong><small>View your achievement</small></span>
+                    <span class="card-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="account-grid" aria-label="Account and administration">
+            <article class="account-card">
+                <div class="account-card-icon" aria-hidden="true">◉</div>
+                <div>
+                    <p class="eyebrow">YOUR ACCOUNT</p>
+                    <h2>Manage your profile</h2>
+                    <p>Keep your details up to date and review your interview preparation results.</p>
+                </div>
+                <div class="account-actions">
+                    <a th:href="@{/profile}">My Profile <span aria-hidden="true">→</span></a>
+                    <a th:href="@{/results}">My Results <span aria-hidden="true">→</span></a>
+                </div>
+            </article>
+
+            <article class="admin-card">
+                <div>
+                    <p class="eyebrow">ADMINISTRATION</p>
+                    <h2>Admin Panel</h2>
+                    <p>Access user management and administrative controls.</p>
+                </div>
+                <a class="admin-action" th:href="@{/admin/users}">Open Admin Panel <span aria-hidden="true">→</span></a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2026 Interview Portal</span>
+        <span>Prepare with purpose.</span>
+    </footer>
+</body>
+</html>

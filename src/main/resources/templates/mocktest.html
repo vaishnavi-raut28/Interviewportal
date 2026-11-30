@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Mock Test</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Java Mock Test</h1>
+
+<form action="/result" method="post">
+
+<h3>1. What does JVM stand for?</h3>
+<input type="radio" name="q1"value="Java Virtual Machine">Java Virtual Machine<br>
+<input type="radio" name="q1"value="Java Variable Method ">Java Variable Method<br>
+<input type="radio" name="q1"value="Java Version Manager">Java Version Manager<br><br>
+
+<h3>2. Which keyword is used to inherit a class?</h3>
+<input type="radio" name="q2"value="implement">implement<br>
+<input type="radio" name="q2"value="extends">extends<br>
+<input type="radio" name="q2"value="import">import<br><br>
+
+<h3>3. Which annotation starts a Spring Boot application?</h3>
+<input type="radio" name="q3"value="@Controller">@Controller<br>
+<input type="radio" name="q3"value="@Service">@Service<br>
+<input type="radio" name="q3"value="@SpringBootApplication">@SpringBootApplication<br><br>
+
+<h3>4. SQL stands for?</h3>
+<input type="radio" name="q4"value="Structured Query Language">Structured Query Language<br>
+<input type="radio" name="q4"value="Simple Query Language">Simple Query Language<br>
+<input type="radio" name="q4"value="System Query Language">System Query Language<br><br>
+
+<h3>5. Which database are you using in this project?</h3>
+<input type="radio" name="q5"value="Oracle">Oracle<br>
+<input type="radio" name="q5"value="MySQL">MySQL<br>
+<input type="radio" name="q5"value="MongoDB">MongoDB<br><br>
+
+<button type="submit">Submit Test</button>
+
+</form>
+
+<br>
+
+<a href="/dashboard">
+    <button type="button">Back Dashboard</button>
+</a>
+
+</div>
+
+</body>
+</html>

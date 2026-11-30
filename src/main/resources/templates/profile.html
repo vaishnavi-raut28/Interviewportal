@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Student Profile</h1>
+
+<h3>Name:</h3>
+<p th:text="${name}"></p>
+
+<h3>Course:</h3>
+<p th:text="${course}"></p>
+
+<h3>Email:</h3>
+<p th:text="${email}"></p>
+
+<br>
+
+<a href="/dashboard">
+    <button>Back Dashboard</button>
+</a>
+
+<!-- <a href="/dashboard">
+    <button>Back Dashboard</button>
+</a> -->
+
+</div>
+
+</body>
+</html>

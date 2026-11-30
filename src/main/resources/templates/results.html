@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Mock Test History</title>
+</head>
+<body>
+
+<h1>Mock Test History</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>User Name</th>
+    <th>Test Name</th>
+    <th>Score</th>
+    <th>Date</th>
+</tr>
+
+<tr th:each="history : ${historyList}">
+
+    <td th:text="${history.id}"></td>
+    <td th:text="${history.userName}"></td>
+    <td th:text="${history.testName}"></td>
+    <td th:text="${history.score}"></td>
+    <td th:text="${history.testDate}"></td>
+
+</tr>
+
+</table>
+
+<br>
+
+<a href="/dashboard">
+    <button>Back Dashboard</button>
+</a>
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Spring Boot Mock Test</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Spring Boot Mock Test</h1>
+
+<form action="/springbootresult" method="post">
+
+<h3>1. Which annotation is used to start a Spring Boot application?</h3>
+
+<input type="radio" name="q1" value="@SpringBootApplication"> @SpringBootApplication<br>
+<input type="radio" name="q1" value="@Controller"> @Controller<br>
+<input type="radio" name="q1" value="@Service"> @Service<br><br>
+
+<h3>2. Which embedded server is used by default in Spring Boot?</h3>
+
+<input type="radio" name="q2" value="Tomcat"> Tomcat<br>
+<input type="radio" name="q2" value="GlassFish"> GlassFish<br>
+<input type="radio" name="q2" value="JBoss"> JBoss<br><br>
+
+<h3>3. Which annotation is used for dependency injection?</h3>
+
+<input type="radio" name="q3" value="@Autowired"> @Autowired<br>
+<input type="radio" name="q3" value="@Bean"> @Bean<br>
+<input type="radio" name="q3" value="@Entity"> @Entity<br><br>
+
+<h3>4. Which file contains Spring Boot configuration?</h3>
+
+<input type="radio" name="q4" value="application.properties"> application.properties<br>
+<input type="radio" name="q4" value="pom.xml"> pom.xml<br>
+<input type="radio" name="q4" value="index.html"> index.html<br><br>
+
+<h3>5. Spring Boot follows which architecture?</h3>
+
+<input type="radio" name="q5" value="MVC"> MVC<br>
+<input type="radio" name="q5" value="DAO"> DAO<br>
+<input type="radio" name="q5" value="Singleton"> Singleton<br><br>
+
+<button type="submit">Submit Test</button>
+
+</form>
+
+<br>
+
+<a href="/dashboard">
+<button type="button">Back Dashboard</button>
+</a>
+
+</div>
+
+</body>
+</html>

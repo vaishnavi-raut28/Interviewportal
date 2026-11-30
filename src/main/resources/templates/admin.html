@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Admin Panel</title>
+</head>
+
+<body>
+
+<h1>Registered Students</h1>
+
+<table border="1">
+
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Action</th>
+</tr>
+
+<tr th:each="user : ${users}">
+
+<td th:text="${user.id}"></td>
+
+<td th:text="${user.name}"></td>
+
+<td th:text="${user.email}"></td>
+
+<td>
+
+<a th:href="@{/edit/{id}(id=${user.id})}">
+<button>Edit</button>
+</a>
+
+<a th:href="@{/delete/{id}(id=${user.id})}">
+<button>Delete</button>
+</a>
+
+<a href="/dashboard">
+    <button>Back Dashboard</button>
+</a>
+
+</td>
+
+</tr>
+
+</table>
+
+<br>
+
+<a href="/dashboard">
+<button>Back Dashboard</button>
+</a>
+
+</body>
+</html>

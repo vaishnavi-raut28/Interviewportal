@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Certificate</title>
+</head>
+<body>
+
+<center>
+
+<h1>🏆 Certificate of Achievement</h1>
+
+<hr>
+
+<h2>This Certificate is Presented To</h2>
+
+<h1 th:text="${username}"></h1>
+
+<h3>For Successfully Completing</h3>
+
+<h2>Java Mock Test</h2>
+
+<h3>Smart Interview Preparation Portal</h3>
+
+<br><br>
+
+<h4>Date: <span th:text="${#dates.createNow()}"></span></h4>
+
+<hr>
+
+<a href="/dashboard">
+    <button>Back Dashboard</button>
+</a>
+
+</center>
+
+</body>
+</html>

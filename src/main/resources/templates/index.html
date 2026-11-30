@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Java developer interview preparation, practical questions, and mock tests.">
+    <title>Interview Portal | Java Interview Preparation</title>
+    <link rel="stylesheet" th:href="@{/home.css}">
+</head>
+<body class="home-page">
+    <header class="home-header">
+        <nav class="home-nav" aria-label="Primary navigation">
+            <a class="home-brand" th:href="@{/}">
+                <span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span>
+                <span>Interview Portal</span>
+            </a>
+            <div class="home-nav-links">
+                <a th:href="@{/}">Home</a>
+                <a th:href="@{/learn}">Learn</a>
+                <a th:href="@{/practice}">Practice</a>
+                <a th:href="@{/mocktest}">Mock Tests</a>
+                <a th:href="@{/resources}">Resources</a>
+            </div>
+            <div class="home-auth-links">
+                <a class="login-link" th:href="@{/login}">Login</a>
+                <a class="register-link" th:href="@{/register}">Create Account</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home-hero section-width" aria-labelledby="hero-heading">
+            <div class="hero-copy">
+                <p class="section-label">JAVA INTERVIEW PREPARATION</p>
+                <h1 id="hero-heading">Build the Skills.<br><em>Crack the Interview.</em></h1>
+                <p class="hero-description">Master Java, Spring Boot and SQL with structured learning, practical interview questions and realistic mock tests.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" th:href="@{/login}">Start Preparing <span aria-hidden="true">&#8594;</span></a>
+                    <a class="button button-outline" th:href="@{/mocktest}">Take a Mock Test</a>
+                </div>
+                <p class="topic-line">Java <span>&bull;</span> Spring Boot <span>&bull;</span> SQL <span>&bull;</span> Interview Practice</p>
+            </div>
+
+            <div class="interview-visual" aria-label="Interview preparation materials">
+                <div class="visual-paper paper-back" aria-hidden="true"></div>
+                <article class="question-sheet">
+                    <div class="sheet-header"><span class="sheet-mark">IP</span><span>JAVA INTERVIEW NOTES</span></div>
+                    <div class="sheet-title">Technical Interview<br>Preparation</div>
+                    <div class="question-line"><span>01</span><div><b>Explain the difference between JDK and JRE.</b><i></i><i></i></div></div>
+                    <div class="question-line"><span>02</span><div><b>What is dependency injection?</b><i></i><i></i></div></div>
+                    <div class="question-line"><span>03</span><div><b>When would you use a SQL JOIN?</b><i></i><i></i></div></div>
+                    <div class="sheet-footer"><span>Structured preparation</span><span class="check-mark" aria-hidden="true">&#10003;</span></div>
+                </article>
+                <div class="prep-card prep-card-top"><span class="prep-icon" aria-hidden="true">J</span><div><b>Java Fundamentals</b><small>Concept review</small></div></div>
+                <div class="prep-card prep-card-bottom"><span class="prep-icon icon-teal" aria-hidden="true">Q</span><div><b>Practice Questions</b><small>Interview-focused</small></div></div>
+            </div>
+        </section>
+
+        <section class="learning-section" id="learn" aria-labelledby="learning-heading">
+            <div class="section-width">
+                <div class="section-heading">
+                    <p class="section-label">LEARN WITH PURPOSE</p>
+                    <h2 id="learning-heading">Everything you need to prepare</h2>
+                    <p>Build a reliable foundation, then turn your knowledge into strong interview answers.</p>
+                </div>
+                <div class="topic-grid">
+                    <a class="topic-card" th:href="@{/java}"><span class="topic-icon java-icon" aria-hidden="true">J</span><h3>Java</h3><p>Core Java, OOP, Collections, Exception Handling and commonly asked interview questions.</p><span class="explore-link">Explore <b aria-hidden="true">&#8594;</b></span></a>
+                    <a class="topic-card" th:href="@{/springboot}"><span class="topic-icon spring-icon" aria-hidden="true">S</span><h3>Spring Boot</h3><p>Spring fundamentals, REST APIs, dependency injection and real-world backend concepts.</p><span class="explore-link">Explore <b aria-hidden="true">&#8594;</b></span></a>
+                    <a class="topic-card" th:href="@{/sql}"><span class="topic-icon sql-icon" aria-hidden="true">SQL</span><h3>SQL</h3><p>Queries, joins, subqueries, database concepts and SQL interview practice.</p><span class="explore-link">Explore <b aria-hidden="true">&#8594;</b></span></a>
+                    <a class="topic-card" th:href="@{/mocktest}"><span class="topic-icon mock-icon" aria-hidden="true">M</span><h3>Mock Interviews</h3><p>Test your knowledge with structured mock tests and track your preparation.</p><span class="explore-link">Explore <b aria-hidden="true">&#8594;</b></span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="help-section" id="how-it-helps" aria-labelledby="help-heading">
+            <div class="section-width">
+                <div class="section-heading help-heading"><p class="section-label">A CLEAR PREPARATION PATH</p><h2 id="help-heading">How Interview Portal Helps You</h2></div>
+                <div class="steps-grid">
+                    <article class="step"><span>01</span><h3>Learn</h3><p>Build strong fundamentals with structured topics.</p></article>
+                    <article class="step"><span>02</span><h3>Practice</h3><p>Solve interview questions and technical exercises.</p></article>
+                    <article class="step"><span>03</span><h3>Test Yourself</h3><p>Take mock tests and identify areas for improvement.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="section-width cta-content">
+                <div><p class="section-label">START TODAY</p><h2>Ready for your next interview?</h2><p>Start preparing today and turn your knowledge into confidence.</p></div>
+                <div class="cta-actions"><a class="button button-light" th:href="@{/login}">Start Learning</a><a class="button button-quiet" th:href="@{/mocktest}">Take Mock Test</a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="home-footer">
+        <div class="section-width footer-content"><a class="home-brand" th:href="@{/}"><span class="brand-symbol" aria-hidden="true">&lt;/&gt;</span><span>Interview Portal</span></a><p>Java <span>|</span> Spring Boot <span>|</span> SQL <span>|</span> Mock Tests</p></div>
+    </footer>
+</body>
+</html>

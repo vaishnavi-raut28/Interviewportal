@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <title>Edit User</title>
+</head>
+
+<body>
+
+<h1>Edit Student</h1>
+
+<form action="/update" method="post">
+
+<input type="hidden" name="id" th:value="${user.id}">
+
+<label>Name</label><br>
+<input type="text" name="name" th:value="${user.name}"><br><br>
+
+<label>Email</label><br>
+<input type="email" name="email" th:value="${user.email}"><br><br>
+
+<label>Password</label><br>
+<input type="text" name="password" th:value="${user.password}"><br><br>
+
+<button type="submit">Update</button>
+
+</form>
+
+<br>
+
+<a href="/admin/users">
+<button>Back</button>
+</a>
+
+<a href="/dashboard">
+    <button>Back Dashboard</button>
+</a>
+
+</body>
+
+</html> 
